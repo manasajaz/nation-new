@@ -1,0 +1,297 @@
+
+
+@font-face {
+    font-family: 'Urbanist-Bold';
+    src: url(../fonts/Urbanist/Urbanist-Bold.ttf) format('truetype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Urbanist-Light';
+    src: url(../fonts/Urbanist/Urbanist-Light.ttf) format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Urbanist-Medium';
+    src: url(../fonts/Urbanist/Urbanist-Medium.ttf) format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Urbanist-Regular';
+    src: url(../fonts/Urbanist/Urbanist-Regular.ttf) format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Urbanist-SemiBold';
+    src: url(../fonts/Urbanist/Urbanist-SemiBold.ttf) format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Urbanist-Regular', sans-serif;
+}
+
+/* body {
+      font-family: "Urbanist", sans-serif;
+} */
+
+.bold {
+    font-family: 'Urbanist-Bold', sans-serif;
+}
+
+
+.medium {
+    font-family: 'Urbanist-Medium', sans-serif;
+}
+
+.regular {
+    font-family: 'Urbanist-Regular', sans-serif;
+}
+
+.semi-bold {
+    font-family: 'Urbanist-SemiBold', sans-serif;
+}
+
+
+/*@font-face {*/
+/*    font-family: 'Poppins-Bold';*/
+/*    src: url(../fonts/Poppins/Poppins-Bold.ttf) format('truetype');*/
+/*    font-weight: 700;*/
+/*    font-style: normal;*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: 'Poppins-Light';*/
+/*    src: url(../fonts/Poppins/Poppins-Light.ttf) format('truetype');*/
+/*    font-weight: 300;*/
+/*    font-style: normal;*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: 'Poppins-Medium';*/
+/*    src: url(../fonts/Poppins/Poppins-Medium.ttf) format('truetype');*/
+/*    font-weight: 500;*/
+/*    font-style: normal;*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: 'Poppins-Regular';*/
+/*    src: url(../fonts/Poppins/Poppins-Regular.ttf) format('truetype');*/
+/*    font-weight: 400;*/
+/*    font-style: normal;*/
+/*}*/
+
+/*@font-face {*/
+/*    font-family: 'Poppins-SemiBold';*/
+/*    src: url(../fonts/Poppins/Poppins-SemiBold.ttf) format('truetype');*/
+/*    font-weight: 600;*/
+/*    font-style: normal;*/
+/*}*/
+
+
+
+/*body {*/
+/*    font-family: 'Poppins-Regular', sans-serif;*/
+/*}*/
+
+/*.thin {*/
+/*    font-family: 'Poppins-Thin', sans-serif;*/
+/*}*/
+
+/*.black {*/
+/*    font-family: 'Poppins-Black', sans-serif;*/
+/*}*/
+
+/*.bold {*/
+/*    font-family: 'Poppins-Bold', sans-serif;*/
+/*}*/
+
+/*.extra-bold {*/
+/*    font-family: 'Poppins-ExtraBold', sans-serif;*/
+/*}*/
+
+/*.extra-light {*/
+/*    font-family: 'Poppins-ExtraLight', sans-serif;*/
+/*}*/
+
+/*.light {*/
+/*    font-family: 'Poppins-Light', sans-serif;*/
+/*}*/
+
+/*.medium {*/
+/*    font-family: 'Poppins-Medium', sans-serif;*/
+/*}*/
+
+/*.regular {*/
+/*    font-family: 'Poppins-Regular', sans-serif;*/
+/*}*/
+
+/*.semi-bold {*/
+/*    font-family: 'Poppins-SemiBold', sans-serif;*/
+/*}*/
+
+.owl-carousel.owl-testimonials .owl-item img {
+    width: unset !important;
+}
+
+.custom-shadow{
+    box-shadow: 2px 4px solid black;
+}
+
+.owl-logo-slider .owl-stage{
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.custom-scrollbar::-webkit-scrollbar {
+    width: 2px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #fff;
+    border-radius: 4px;
+    border: 2px solid #000000;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background-color: #8a8888;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+.start-btn {
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    border-radius: 100%;
+    transition: .3s ease-in-out;
+    box-shadow: rgba(193, 244, 246, .8) 0 0 0 0;
+    animation: 1.2s cubic-bezier(.8, 0, 0, 1) infinite pulse;
+    align-items: center;
+    border: 0
+}
+@keyframes pulse {
+    100% {
+        box-shadow: 0 0 0 45px rgba(193, 244, 246, 0)
+    }
+}
+.vert-tab>div {
+    width: 32%;
+    cursor: pointer;
+    overflow: hidden;
+}
+/*.small-content {*/
+/*    min-width: 1400px !important;*/
+/*    overflow: hidden;*/
+/*    padding-left: 630px;*/
+/*}*/
+.recr-content {
+    display: flex;
+    /* align-items: center; */
+    /* justify-content: center; */
+    padding: 30px 20px;
+}
+.recr-content.active {
+    padding: 20px;
+    padding-bottom: 70px;
+    width: 100%;
+}
+.recr-content h3 {
+    white-space: nowrap;
+}
+.work_items_content {
+    display: none;
+}
+.vert_tab_image_wrrapeer {
+    display: flex;
+    align-items: center;
+}
+.vert-tab-content h2 {
+    text-align: left;
+}
+.vert-tab-content h4 {
+    text-align: left;
+}
+.vert-tab-content p {
+    margin-left: 0px;
+    margin-right: auto;
+}
+.recr-content.active {
+    width: 100%;
+    background-color: #f5f5f5 !important;
+    /*margin-right: 20px;*/
+}
+.recr-content.active .work_items_content {
+    display: block;
+}
+.recr-content.active .small-content {
+    display: none;
+}
+.vert-tab {
+    display: flex;
+}
+@media (max-width: 1023px) {
+    .vert-tab {
+        flex-wrap: wrap;
+        /* justify-content: center; */
+    }
+    .vert-tab>div {
+        width: 48%;
+        margin: 1%;
+    }
+}
+@media (max-width: 767px) {
+    .vert-tab>div {
+         width: 48%;
+        margin: 1%;
+    }
+
+    .recr-content.active {
+        width: 100%;
+        margin-right: 0px;
+    }
+
+    .small-content {
+        /*padding-left: 566px;*/
+        padding-bottom: 20px;
+    }
+}
+@media (max-width: 640px) {
+    .vert-tab>div {
+        width: 100%;
+        margin: 0 0 1rem 0;
+        min-height: 254px !important;
+        max-height: 254px !important;
+    }
+
+    .recr-content.active {
+        width: 100%;
+        margin-right: 0px;
+        min-height: 380px !important;
+        max-height: 380px !important;
+    }
+
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background-color: #b12130;
+    border-radius: 4px;
+    border: 2px solid #b12130;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background-color: #f5f5f5;
+    border-radius: 4px;
+    margin-left: 10px;
+}
